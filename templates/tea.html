@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Select your tea</h2>
+
+<form method="POST">
+    {% for tea, price in teas.items() %}
+        <input type="radio" name="tea" value="{{tea}}" required>
+        {{tea}} (£{{price}})
+        <br>
+    {% endfor %}
+    <button class="button">Next</button>
+</form>
+
+{% endblock %}

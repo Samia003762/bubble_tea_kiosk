@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Customise your drink</h2>
+
+<form method="POST">
+
+<h3>Milk</h3>
+{% for option in milk %}
+<input type="radio" name="milk" value="{{option}}" required> {{option}}<br>
+{% endfor %}
+
+<h3>Sweetness</h3>
+{% for option in sweetness %}
+<input type="radio" name="sweetness" value="{{option}}" required> {{option}}<br>
+{% endfor %}
+
+<h3>Ice</h3>
+{% for option in ice %}
+<input type="radio" name="ice" value="{{option}}" required> {{option}}<br>
+{% endfor %}
+
+<button class="button">Next</button>
+</form>
+
+{% endblock %}

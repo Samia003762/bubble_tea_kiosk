@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Your Order</h2>
+
+<p>Tea: {{order.tea}}</p>
+<p>Milk: {{order.milk}}</p>
+<p>Sweetness: {{order.sweetness}}</p>
+<p>Ice: {{order.ice}}</p>
+<p>Boba: {{order.boba}}</p>
+
+<h3>Total: £{{total}}</h3>
+
+<a href="/" class="button">Start New Order</a>
+
+{% endblock %}
